@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+pandas
+httpx
+aiosqlite
+gtfs-realtime-bindings
+apscheduler[asyncio]
+redis[hiredis]
+orjson
+requests
